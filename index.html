@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олександр Ростиславович - Python Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://i.postimg.cc/9fqYVvxh/logo.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <aside class="sidebar " data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img src="https://i.postimg.cc/JzBWVhW4/my-avatar.png" alt="avatar" width="80">
+                </figure>
+
+                <div class="info-content">
+                    <h1 class="name" title="Олександр Ростиславович" style="font-size: 18px;">Олександр<br>Ростиславович</h1>
+                    <p class="title">Python Developer</p>
+                </div>
+
+                <button class="info-more-btn" data-sidebar-btn>
+                    <span>Show Contacts</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info-more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+
+                            <a href="#" class="contact-link" data-copy="novytskyi.oleksandr@chnu.edu.ua" onclick="copyToClipboard(event, this.dataset.copy)">novytskyi.oleksandr@chnu.edu.ua</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+
+                            <a href="#" class="contact-link" data-copy="(050)-567-49-48" onclick="copyToClipboard(event, this.dataset.copy)">(050)-567-49-48</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="logo-github"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">GitHub</p>
+
+                            <a href="https://github.com/oleksandr38kebab342" class="contact-link" target="_blank">github.com/oleksandr38kebab342</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+
+                            <address>м. Чернівці, Україна</address>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+
+                <ul class="social-list">
+                    <li class="social-item"><a href="https://github.com/oleksandr38kebab342" class="social-link" target="_blank"><ion-icon name="logo-github"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://t.me/ShadowSoundtrack" class="social-link" target="_blank"><ion-icon name="paper-plane-outline"></ion-icon></a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" data-nav-link>Про мене</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Резюме</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Портфоліо</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Контакти</button></li>
+                </ul>
+            </nav>
+
+            <article class="about active" data-page="про мене">
+                <header>
+                    <h2 class="h2 article-title">Про мене</h2>
+                </header>
+
+                <section class="about-text">
+                    <p>Професійний Python-розробник з 2-річним досвідом створення рішень для автоматизації, веб-скрапінгу та бекенду. Маю глибокі практичні навички роботи з Playwright, Scrapy, BeautifulSoup для збору даних. Маю дослідний досвід з-додатків на Flask та FastAPI.</p>
+                    <p>Розумію принципи ООП, MVC архітектури та роботи баз даних. Спеціалізуюся на парсингу даних, розробці ботів, автоматизації та створенні веб-додатків.</p>
+                </section>
+
+                <section class="service">
+                    <h3 class="h3 service-title">Чим я займаюся</h3>
+
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Web Scraping & Data Mining</h4>
+                                <p class="service-item-text">Розробляю та оптимізую парсери для збору даних з веб-сайтів без API, використовуючи Playwright та Scrapy.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/4389jZkP/icon-design.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Web Development (Flask/FastAPI)</h4>
+                                <p class="service-item-text">Створюю бекенд для невеликих інтернет-магазинів: архітектура MVC, робота з формами, сесіями та маршрутизацією.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/xjLdzYxZ/icon-app.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Automation</h4>
+                                <p class="service-item-text">Розробляю алгоритми для обходу захисту від ботів та емуляції дій користувача. Автоматизую процеси через Telegram-боти (Telebot).</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/0NL8zHpx/icon-photo.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Data Science Tools</h4>
+                                <p class="service-item-text">Використовую Pandas для обробки та аналізу даних, базові знання sklearn та TensorFlow.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="clients">
+
+            </article>
+            
+            <article class="resume " data-page="резюме">
+                <header>
+                    <h2 class="h2 article-title">Резюме</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Освіта</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Чернівецький Національний Університет ім. Юрія Федьковича</h4>
+                            <span>Навчаюсь (3 курс)</span>
+                            <p class="timeline-text"><strong>Факультет:</strong> Навчально Науковий Інститут Фізико Технічних та комп'ютерних наук<br><strong>Спеціальність:</strong> Електронні комунікації та радіотехніка (Телекомунікації)</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Бакалаврат</h4>
+                           </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Досвід роботи</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Python Developer (Freelance)</h4>
+                            <span>Березень 2023 – Теперішній час</span>
+                            <p class="timeline-text"><strong>Спеціалізація:</strong> Парсинг даних, розробка ботів, автоматизація.<br><br><strong>Web Scraping & Data Mining:</strong> Розробляв та оптимізував парсери для збору даних з веб-сайтів без API, використовуючи Playwright та Scrapy. Реалізував алгоритми для обходу захисту від ботів та емуляції дій користувача. Автоматизував процеси обробки великих масивів даних (збереження в SQLite/CSV).<br><br><strong>Web Development (Flask/FastAPI):</strong> Створював бекенд для невеликих інтернет-магазинів: архітектура MVC, робота з формами, сесіями та маршрутизацією. Інтегрував сторонні API (платіжні системи, сервіси доставки).<br><br><strong>Automation:</strong> Створив систему оповіщення через Telegram-бота (Telebot) для моніторингу подій у реальному часі.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="skill">
+                    <h3 class="h3 skills-title">Технічні навички</h3>
+
+                    <ul class="skills-list content-card">
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Python (Strong Junior)</h5>
+                                <data value="75">75%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Web Scraping (Playwright, Scrapy, BeautifulSoup)</h5>
+                                <data value="85">85%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Flask / FastAPI</h5>
+                                <data value="70">70%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 70%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">SQL (SQLite) / Data Science Tools (Pandas)</h5>
+                                <data value="65">65%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 65%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Git / Docker (Basic) / Linux (Bash)</h5>
+                                <data value="60">60%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 60%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Frontend (HTML, CSS, JavaScript)</h5>
+                                <data value="55">55%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 55%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article class="portfolio " data-page="портфоліо">
+                <header>
+                    <h2 class="h2 article-title">Портфоліо</h2>
+                </header>
+
+                <section class="about-text" style="margin-bottom: 2rem;">
+                    <p style="background: var(--border-gradient-onyx); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--jet);">
+                        <ion-icon name="lock-closed-outline" style="font-size: 1.2rem; vertical-align: middle; margin-right: 0.5rem;"></ion-icon>
+                        <strong>Примітка щодо портфоліо:</strong> Більшість моїх найкращих проектів є <strong>комерційними</strong> і тому <strong>приватними (не публічними на GitHub)</strong>. Нижче представлені деякі навчальні та публічні проекти для демонстрації технічних навичок. Детальніше про комерційні проекти можу розповісти на співбесіді.
+                    </p>
+                </section>
+
+                <section class="projects">
+                    <ul class="project-list">
+                        <li class="project-item active" data-filter-item data-category="automation">
+                            <a href="https://github.com/oleksandr38kebab342/analiz_sys.log_pc/tree/main" target="_blank">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="logo-github"></ion-icon>
+                                    </div>
+
+                                    <img src="https://i.postimg.cc/qRHpHMyd/project-1.jpg" alt="system log analyzer" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Аналізатор системних логів</h3>
+                                <p class="project-category">Python • Парсинг • Автоматизація • .docx</p>
+                                <p class="project-description" style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--light-gray70);">Кросплатформна програма для автоматизації створення звітів про стан комп'ютерних систем. Парсинг і аналіз логів для виявлення критичних помилок з генерацією звітів у форматі .docx.</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="data analysis">
+                            <a href="https://github.com/oleksandr38kebab342/dashboard_traffic" target="_blank">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="logo-github"></ion-icon>
+                                    </div>
+
+                                    <img src="https://i.postimg.cc/bNrcM2Wt/project-2.png" alt="network traffic dashboard" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Dashboard аналізу мобільного трафіку</h3>
+                                <p class="project-category">Python • Pandas • Візуалізація даних • Аналітика</p>
+                                <p class="project-description" style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--light-gray70);">Інструмент для операторів мобільного зв'язку: аналіз навантаження мережі, виявлення неполадок, моніторинг трафіку по регіонах з візуальними звітами для прийняття рішень.</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="automation">
+                            <a href="https://github.com/oleksandr38kebab342/analysis_log_router" target="_blank">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="logo-github"></ion-icon>
+                                    </div>
+
+                                    <img src="https://i.postimg.cc/jSJVqYsq/project-3.jpg" alt="router log analyzer bot" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Telegram-бот для аналізу логів роутерів</h3>
+                                <p class="project-category">Python • Telegram Bot • Автоматичний аналіз • Діагностика</p>
+                                <p class="project-description" style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--light-gray70);">Інтелектуальна система для автоматичного аналізу логів домашніх роутерів. Telegram-бот генерує діагностичні звіти про стан мережі для користувачів без технічної підготовки.</p>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="about-text" style="margin-top: 2rem;">
+                    <h3 class="h3" style="margin-bottom: 1rem;">Комерційні проекти (приватні)</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                            <ion-icon name="briefcase-outline" style="position: absolute; left: 0; top: 0.2rem; color: var(--orange-yellow-crayola);"></ion-icon>
+                            <strong>E-commerce парсинг систем:</strong> Розробка складних парсерів для збору цін та товарів з конкурентів (10+ сайтів)
+                        </li>
+                        <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                            <ion-icon name="briefcase-outline" style="position: absolute; left: 0; top: 0.2rem; color: var(--orange-yellow-crayola);"></ion-icon>
+                            <strong>Автоматизація бізнес-процесів:</strong> Інтеграція різних сервісів через API, автоматична генерація звітів
+                        </li>
+                        <li style="margin-bottom: 1rem; padding-left: 1.5rem; position: relative;">
+                            <ion-icon name="briefcase-outline" style="position: absolute; left: 0; top: 0.2rem; color: var(--orange-yellow-crayola);"></ion-icon>
+                            <strong>Backend для стартапів:</strong> Розробка API та адміністративних панелей на Flask/FastAPI
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+
+
+            <article class="contact " data-page="контакти">
+                <header>
+                    <h2 class="h2 article-title">Контакти</h2>
+                </header>
+
+                <section class="about-text" style="margin-bottom: 2rem;">
+                    <p>Для зв'язку використовуйте контактну інформацію в бічній панелі або скористайтеся посиланнями нижче:</p>
+                </section>
+
+                <section class="about-text">
+                    <ul style="list-style: none; padding: 0; display: grid; gap: 1.5rem;">
+                        <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--border-gradient-onyx); border-radius: 14px; border: 1px solid var(--jet);">
+                            <div style="font-size: 2rem; color: var(--orange-yellow-crayola);">
+                                <ion-icon name="mail-outline"></ion-icon>
+                            </div>
+                            <div>
+                                <h4 class="h4" style="margin-bottom: 0.3rem;">Email</h4>
+                                <a href="#" class="contact-link" data-copy="novytskyi.oleksandr@chnu.edu.ua" onclick="copyToClipboard(event, this.dataset.copy)" style="color: var(--light-gray);">novytskyi.oleksandr@chnu.edu.ua</a>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--border-gradient-onyx); border-radius: 14px; border: 1px solid var(--jet);">
+                            <div style="font-size: 2rem; color: var(--orange-yellow-crayola);">
+                                <ion-icon name="call-outline"></ion-icon>
+                            </div>
+                            <div>
+                                <h4 class="h4" style="margin-bottom: 0.3rem;">Телефон</h4>
+                                <a href="#" class="contact-link" data-copy="(050)-567-49-48" onclick="copyToClipboard(event, this.dataset.copy)" style="color: var(--light-gray);">(050)-567-49-48</a>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--border-gradient-onyx); border-radius: 14px; border: 1px solid var(--jet);">
+                            <div style="font-size: 2rem; color: var(--orange-yellow-crayola);">
+                                <ion-icon name="logo-github"></ion-icon>
+                            </div>
+                            <div>
+                                <h4 class="h4" style="margin-bottom: 0.3rem;">GitHub</h4>
+                                <a href="https://github.com/oleksandr38kebab342" target="_blank" style="color: var(--light-gray);">github.com/oleksandr38kebab342</a>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--border-gradient-onyx); border-radius: 14px; border: 1px solid var(--jet);">
+                            <div style="font-size: 2rem; color: var(--orange-yellow-crayola);">
+                                <ion-icon name="paper-plane-outline"></ion-icon>
+                            </div>
+                            <div>
+                                <h4 class="h4" style="margin-bottom: 0.3rem;">Telegram</h4>
+                                <a href="https://t.me/ShadowSoundtrack" target="_blank" style="color: var(--light-gray);">@ShadowSoundtrack</a>
+                            </div>
+                        </li>
+
+                        <li style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--border-gradient-onyx); border-radius: 14px; border: 1px solid var(--jet);">
+                            <div style="font-size: 2rem; color: var(--orange-yellow-crayola);">
+                                <ion-icon name="location-outline"></ion-icon>
+                            </div>
+                            <div>
+                                <h4 class="h4" style="margin-bottom: 0.3rem;">Локація</h4>
+                                <p style="color: var(--light-gray); margin: 0;">м. Чернівці, Україна</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="mapbox" data-mapbox style="margin-top: 2rem;">
+                    <figure>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d169832.48352679!2d25.776346!3d48.2920569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4736d1e8e47631b5%3A0x93ba5c83f22f9e23!2z0KfQtdGA0L3RltCy0YbRlg!5e0!3m2!1suk!2sua!4v1647608789441!5m2!1suk!2sua"
+                         width="400" height="300" loading="lazy"></iframe>
+                    </figure>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+
+    <script>
+        // Функція копіювання в буфер обміну
+        function copyToClipboard(event, text) {
+            event.preventDefault();
+            
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('Скопійовано: ' + text);
+            }).catch(err => {
+                console.error('Помилка копіювання:', err);
+            });
+        }
+
+        // Функція показу toast повідомлення
+        function showToast(message) {
+            // Створюємо toast елемент
+            const toast = document.createElement('div');
+            toast.textContent = message;
+            toast.style.cssText = `
+                position: fixed;
+                bottom: 30px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: var(--orange-yellow-crayola);
+                color: var(--smoky-black);
+                padding: 12px 24px;
+                border-radius: 8px;
+                font-size: 14px;
+                font-weight: 500;
+                z-index: 10000;
+                animation: slideUp 0.3s ease;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            `;
+
+            // Додаємо стилі анімації
+            if (!document.getElementById('toast-animation-style')) {
+                const style = document.createElement('style');
+                style.id = 'toast-animation-style';
+                style.textContent = `
+                    @keyframes slideUp {
+                        from {
+                            opacity: 0;
+                            transform: translateX(-50%) translateY(20px);
+                        }
+                        to {
+                            opacity: 1;
+                            transform: translateX(-50%) translateY(0);
+                        }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+
+            document.body.appendChild(toast);
+
+            // Видаляємо toast через 3 секунди
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transition = 'opacity 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(toast);
+                }, 300);
+            }, 3000);
+        }
+    </script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
